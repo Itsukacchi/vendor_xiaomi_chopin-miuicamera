@@ -1,0 +1,6 @@
+# Izinkan MiuiCamera membaca properti kamera vendor MTK & device_features
+get_prop(priv_app, vendor_camera_prop)
+get_prop(priv_app, vendor_default_prop)
+allow priv_app vendor_camera_prop:file { getattr map open read };
+allow priv_app system_file:dir { getattr open read search };
+allow priv_app system_file:file { getattr map open read };
