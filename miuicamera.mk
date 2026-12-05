@@ -12,7 +12,6 @@ PRODUCT_PACKAGES += \
     libCameraEffectJNI \
     libDocumentProcess \
     libYuvWatermark \
-    libc++_shared \
     libcamera_arcsoft_handgesture \
     libcamera_handgesture_mpbase \
     libcamera_requestutil_jni \

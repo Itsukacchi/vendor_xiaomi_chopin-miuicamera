@@ -1,7 +1,6 @@
 libCameraEffectJNI.so
 libDocumentProcess.so
 libYuvWatermark.so
-libc++_shared.so
 libcamera_arcsoft_handgesture.so
 libcamera_handgesture_mpbase.so
 libcamera_requestutil_jni.so
