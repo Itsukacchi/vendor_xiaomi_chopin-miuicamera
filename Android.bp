@@ -179,20 +179,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libdmabufheap",
-    owner: "xiaomi",
-    strip: { none: true },
-    target: {
-        android_arm64: {
-            srcs: ["proprietary/system_ext/lib64/libdmabufheap.so"],
-        },
-    },
-    compile_multilib: "64",
-    check_elf_files: false,
-    system_ext_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "libhandengine.arcsoft",
     owner: "xiaomi",
     strip: { none: true },
@@ -241,20 +227,6 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: ["proprietary/system_ext/lib64/libijksdl.so"],
-        },
-    },
-    compile_multilib: "64",
-    check_elf_files: false,
-    system_ext_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libion",
-    owner: "xiaomi",
-    strip: { none: true },
-    target: {
-        android_arm64: {
-            srcs: ["proprietary/system_ext/lib64/libion.so"],
         },
     },
     compile_multilib: "64",
@@ -339,20 +311,6 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: ["proprietary/system_ext/lib64/libvideo_extra_interpolator.so"],
-        },
-    },
-    compile_multilib: "64",
-    check_elf_files: false,
-    system_ext_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libyuv",
-    owner: "xiaomi",
-    strip: { none: true },
-    target: {
-        android_arm64: {
-            srcs: ["proprietary/system_ext/lib64/libyuv.so"],
         },
     },
     compile_multilib: "64",

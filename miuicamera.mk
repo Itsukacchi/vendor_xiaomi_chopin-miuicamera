@@ -18,19 +18,16 @@ PRODUCT_PACKAGES += \
     libcamera_requestutil_jni \
     libcamera_video_mein_algo_jni \
     libcamera_yuv_jni \
-    libdmabufheap \
     libhandengine.arcsoft \
     libijkffmpeg \
     libijkplayer \
     libijksdl \
-    libion \
     libmialgo_saliency \
     libmialgo_saliency_jni \
     libmiuiblursdk \
     libmulti-wakeup-engine \
     libvideo_extra_color_converter \
-    libvideo_extra_interpolator \
-    libyuv
+    libvideo_extra_interpolator
 
 PRODUCT_SYSTEM_EXT_PROPERTIES += \
     ro.product.mod_device=chopin_global \
