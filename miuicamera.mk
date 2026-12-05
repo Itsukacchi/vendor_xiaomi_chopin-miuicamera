@@ -1,7 +1,7 @@
 LOCAL_PATH := $(call my-dir)
 
 PRODUCT_SOONG_NAMESPACES += \
-    $(LOCAL_PATH)
+    vendor/xiaomi/chopin-miuicamera
 
 PRODUCT_PACKAGES += \
     MiuiCamera \
@@ -39,4 +39,4 @@ PRODUCT_SYSTEM_EXT_PROPERTIES += \
     persist.vendor.camera.privapp.list=com.android.camera
 
 SYSTEM_EXT_PRIVATE_SEPOLICY_DIRS += \
-    $(LOCAL_PATH)/sepolicy/private
+    vendor/xiaomi/chopin-miuicamera/sepolicy/private
