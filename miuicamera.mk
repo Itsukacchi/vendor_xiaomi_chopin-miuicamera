@@ -5,6 +5,10 @@ PRODUCT_SOONG_NAMESPACES += \
 
 PRODUCT_PACKAGES += \
     MiuiCamera \
+    privapp-permissions-miuicamera.xml \
+    hiddenapi-package-whitelist-miuicamera.xml \
+    public.libraries-xiaomi.txt \
+    chopin.xml \
     libCameraEffectJNI \
     libDocumentProcess \
     libYuvWatermark \
@@ -27,12 +31,6 @@ PRODUCT_PACKAGES += \
     libvideo_extra_color_converter \
     libvideo_extra_interpolator \
     libyuv
-
-PRODUCT_COPY_FILES += \
-    $(LOCAL_PATH)/configs/permissions/privapp-permissions-miuicamera.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/privapp-permissions-miuicamera.xml \
-    $(LOCAL_PATH)/configs/sysconfig/hiddenapi-package-whitelist-miuicamera.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/sysconfig/hiddenapi-package-whitelist-miuicamera.xml \
-    $(LOCAL_PATH)/configs/etc/public.libraries-xiaomi.txt:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/public.libraries-xiaomi.txt \
-    $(LOCAL_PATH)/configs/etc/device_features/chopin.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/device_features/chopin.xml
 
 PRODUCT_SYSTEM_EXT_PROPERTIES += \
     ro.product.mod_device=chopin_global \

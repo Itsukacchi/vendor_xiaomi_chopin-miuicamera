@@ -21,6 +21,37 @@ android_app_import {
     ],
 }
 
+prebuilt_etc {
+    name: "privapp-permissions-miuicamera.xml",
+    owner: "xiaomi",
+    src: "configs/permissions/privapp-permissions-miuicamera.xml",
+    sub_dir: "permissions",
+    system_ext_specific: true,
+}
+
+prebuilt_etc {
+    name: "hiddenapi-package-whitelist-miuicamera.xml",
+    owner: "xiaomi",
+    src: "configs/sysconfig/hiddenapi-package-whitelist-miuicamera.xml",
+    sub_dir: "sysconfig",
+    system_ext_specific: true,
+}
+
+prebuilt_etc {
+    name: "public.libraries-xiaomi.txt",
+    owner: "xiaomi",
+    src: "configs/etc/public.libraries-xiaomi.txt",
+    system_ext_specific: true,
+}
+
+prebuilt_etc {
+    name: "chopin.xml",
+    owner: "xiaomi",
+    src: "configs/etc/device_features/chopin.xml",
+    sub_dir: "device_features",
+    system_ext_specific: true,
+}
+
 cc_prebuilt_library_shared {
     name: "libCameraEffectJNI",
     owner: "xiaomi",
