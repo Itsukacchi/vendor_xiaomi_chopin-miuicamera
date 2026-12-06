@@ -36,3 +36,11 @@ PRODUCT_SYSTEM_EXT_PROPERTIES += \
 
 SYSTEM_EXT_PRIVATE_SEPOLICY_DIRS += \
     vendor/xiaomi/chopin-miuicamera/sepolicy/private
+
+PRODUCT_PACKAGES += \
+    libhidltransport \
+    libcamera_algoup_jni.xiaomi \
+    libcamera_mianode_jni.xiaomi \
+    libcamera_ispinterface_jni.xiaomi \
+    libmtkisp_metadata_sys \
+    vendor.mediatek.hardware.camera.isphal@1.0-system
